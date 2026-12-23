@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/cover.png" alt="Wildfire forecasting in Rondônia" width="100%"/></p>
+
 # 🔥 Previsão de Queimadas em Rondônia com Machine Learning
 
 Este projeto apresenta uma análise abrangente dos focos de queimadas no estado de Rondônia, utilizando dados históricos e técnicas de aprendizado de máquina para previsão da quantidade diária de focos no município de Porto Velho.
